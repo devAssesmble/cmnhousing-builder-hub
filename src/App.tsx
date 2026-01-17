@@ -3,7 +3,16 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Index from "./pages/Index";
+import Overview from "./pages/Overview";
+import Projects from "./pages/Projects";
+import Listings from "./pages/Listings";
+import Leads from "./pages/Leads";
+import Bargain from "./pages/Bargain";
+import Ads from "./pages/Ads";
+import Analytics from "./pages/Analytics";
+import Documents from "./pages/Documents";
+import Notifications from "./pages/Notifications";
+import Settings from "./pages/Settings";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -15,8 +24,16 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Index />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/" element={<Overview />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/listings" element={<Listings />} />
+          <Route path="/leads" element={<Leads />} />
+          <Route path="/bargain" element={<Bargain />} />
+          <Route path="/ads" element={<Ads />} />
+          <Route path="/analytics" element={<Analytics />} />
+          <Route path="/documents" element={<Documents />} />
+          <Route path="/notifications" element={<Notifications />} />
+          <Route path="/settings" element={<Settings />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
